@@ -1,0 +1,1001 @@
+run,policy,budget,fire_days
+0,No monitoring,3,308
+0,Random,3,243
+0,Myopic,3,135
+0,Whittle index,3,133
+0,Q-learned Whittle,3,137
+1,No monitoring,3,271
+1,Random,3,205
+1,Myopic,3,119
+1,Whittle index,3,119
+1,Q-learned Whittle,3,121
+2,No monitoring,3,238
+2,Random,3,164
+2,Myopic,3,106
+2,Whittle index,3,106
+2,Q-learned Whittle,3,107
+3,No monitoring,3,341
+3,Random,3,274
+3,Myopic,3,139
+3,Whittle index,3,140
+3,Q-learned Whittle,3,137
+4,No monitoring,3,282
+4,Random,3,231
+4,Myopic,3,114
+4,Whittle index,3,117
+4,Q-learned Whittle,3,120
+5,No monitoring,3,292
+5,Random,3,228
+5,Myopic,3,132
+5,Whittle index,3,132
+5,Q-learned Whittle,3,135
+6,No monitoring,3,262
+6,Random,3,220
+6,Myopic,3,115
+6,Whittle index,3,115
+6,Q-learned Whittle,3,112
+7,No monitoring,3,262
+7,Random,3,204
+7,Myopic,3,108
+7,Whittle index,3,109
+7,Q-learned Whittle,3,111
+8,No monitoring,3,255
+8,Random,3,190
+8,Myopic,3,95
+8,Whittle index,3,95
+8,Q-learned Whittle,3,95
+9,No monitoring,3,226
+9,Random,3,163
+9,Myopic,3,85
+9,Whittle index,3,86
+9,Q-learned Whittle,3,88
+10,No monitoring,3,257
+10,Random,3,214
+10,Myopic,3,117
+10,Whittle index,3,118
+10,Q-learned Whittle,3,117
+11,No monitoring,3,253
+11,Random,3,200
+11,Myopic,3,112
+11,Whittle index,3,111
+11,Q-learned Whittle,3,110
+12,No monitoring,3,313
+12,Random,3,249
+12,Myopic,3,125
+12,Whittle index,3,122
+12,Q-learned Whittle,3,123
+13,No monitoring,3,264
+13,Random,3,208
+13,Myopic,3,118
+13,Whittle index,3,118
+13,Q-learned Whittle,3,119
+14,No monitoring,3,249
+14,Random,3,175
+14,Myopic,3,108
+14,Whittle index,3,108
+14,Q-learned Whittle,3,113
+15,No monitoring,3,258
+15,Random,3,218
+15,Myopic,3,120
+15,Whittle index,3,120
+15,Q-learned Whittle,3,121
+16,No monitoring,3,269
+16,Random,3,212
+16,Myopic,3,102
+16,Whittle index,3,102
+16,Q-learned Whittle,3,103
+17,No monitoring,3,269
+17,Random,3,206
+17,Myopic,3,127
+17,Whittle index,3,124
+17,Q-learned Whittle,3,126
+18,No monitoring,3,231
+18,Random,3,188
+18,Myopic,3,105
+18,Whittle index,3,105
+18,Q-learned Whittle,3,109
+19,No monitoring,3,282
+19,Random,3,240
+19,Myopic,3,128
+19,Whittle index,3,128
+19,Q-learned Whittle,3,130
+20,No monitoring,3,290
+20,Random,3,239
+20,Myopic,3,136
+20,Whittle index,3,136
+20,Q-learned Whittle,3,135
+21,No monitoring,3,275
+21,Random,3,213
+21,Myopic,3,123
+21,Whittle index,3,123
+21,Q-learned Whittle,3,123
+22,No monitoring,3,280
+22,Random,3,215
+22,Myopic,3,121
+22,Whittle index,3,121
+22,Q-learned Whittle,3,123
+23,No monitoring,3,260
+23,Random,3,197
+23,Myopic,3,117
+23,Whittle index,3,117
+23,Q-learned Whittle,3,118
+24,No monitoring,3,240
+24,Random,3,188
+24,Myopic,3,116
+24,Whittle index,3,116
+24,Q-learned Whittle,3,117
+25,No monitoring,3,237
+25,Random,3,202
+25,Myopic,3,117
+25,Whittle index,3,117
+25,Q-learned Whittle,3,114
+26,No monitoring,3,225
+26,Random,3,202
+26,Myopic,3,114
+26,Whittle index,3,115
+26,Q-learned Whittle,3,118
+27,No monitoring,3,278
+27,Random,3,230
+27,Myopic,3,125
+27,Whittle index,3,126
+27,Q-learned Whittle,3,124
+28,No monitoring,3,217
+28,Random,3,190
+28,Myopic,3,101
+28,Whittle index,3,104
+28,Q-learned Whittle,3,104
+29,No monitoring,3,268
+29,Random,3,220
+29,Myopic,3,111
+29,Whittle index,3,112
+29,Q-learned Whittle,3,113
+30,No monitoring,3,253
+30,Random,3,213
+30,Myopic,3,133
+30,Whittle index,3,134
+30,Q-learned Whittle,3,135
+31,No monitoring,3,244
+31,Random,3,201
+31,Myopic,3,118
+31,Whittle index,3,118
+31,Q-learned Whittle,3,116
+32,No monitoring,3,300
+32,Random,3,249
+32,Myopic,3,134
+32,Whittle index,3,131
+32,Q-learned Whittle,3,130
+33,No monitoring,3,338
+33,Random,3,267
+33,Myopic,3,140
+33,Whittle index,3,140
+33,Q-learned Whittle,3,142
+34,No monitoring,3,253
+34,Random,3,200
+34,Myopic,3,125
+34,Whittle index,3,121
+34,Q-learned Whittle,3,121
+35,No monitoring,3,224
+35,Random,3,185
+35,Myopic,3,120
+35,Whittle index,3,116
+35,Q-learned Whittle,3,116
+36,No monitoring,3,247
+36,Random,3,210
+36,Myopic,3,117
+36,Whittle index,3,115
+36,Q-learned Whittle,3,118
+37,No monitoring,3,255
+37,Random,3,216
+37,Myopic,3,115
+37,Whittle index,3,114
+37,Q-learned Whittle,3,116
+38,No monitoring,3,282
+38,Random,3,243
+38,Myopic,3,140
+38,Whittle index,3,141
+38,Q-learned Whittle,3,143
+39,No monitoring,3,260
+39,Random,3,213
+39,Myopic,3,117
+39,Whittle index,3,118
+39,Q-learned Whittle,3,119
+40,No monitoring,3,255
+40,Random,3,216
+40,Myopic,3,120
+40,Whittle index,3,118
+40,Q-learned Whittle,3,118
+41,No monitoring,3,245
+41,Random,3,192
+41,Myopic,3,105
+41,Whittle index,3,105
+41,Q-learned Whittle,3,108
+42,No monitoring,3,280
+42,Random,3,231
+42,Myopic,3,116
+42,Whittle index,3,115
+42,Q-learned Whittle,3,117
+43,No monitoring,3,281
+43,Random,3,201
+43,Myopic,3,109
+43,Whittle index,3,111
+43,Q-learned Whittle,3,113
+44,No monitoring,3,253
+44,Random,3,205
+44,Myopic,3,121
+44,Whittle index,3,120
+44,Q-learned Whittle,3,121
+45,No monitoring,3,238
+45,Random,3,188
+45,Myopic,3,109
+45,Whittle index,3,109
+45,Q-learned Whittle,3,110
+46,No monitoring,3,256
+46,Random,3,219
+46,Myopic,3,131
+46,Whittle index,3,131
+46,Q-learned Whittle,3,133
+47,No monitoring,3,219
+47,Random,3,174
+47,Myopic,3,103
+47,Whittle index,3,100
+47,Q-learned Whittle,3,102
+48,No monitoring,3,249
+48,Random,3,221
+48,Myopic,3,104
+48,Whittle index,3,105
+48,Q-learned Whittle,3,110
+49,No monitoring,3,298
+49,Random,3,236
+49,Myopic,3,128
+49,Whittle index,3,128
+49,Q-learned Whittle,3,129
+50,No monitoring,3,303
+50,Random,3,262
+50,Myopic,3,129
+50,Whittle index,3,130
+50,Q-learned Whittle,3,131
+51,No monitoring,3,302
+51,Random,3,237
+51,Myopic,3,144
+51,Whittle index,3,143
+51,Q-learned Whittle,3,145
+52,No monitoring,3,262
+52,Random,3,195
+52,Myopic,3,118
+52,Whittle index,3,116
+52,Q-learned Whittle,3,110
+53,No monitoring,3,288
+53,Random,3,227
+53,Myopic,3,114
+53,Whittle index,3,115
+53,Q-learned Whittle,3,116
+54,No monitoring,3,298
+54,Random,3,231
+54,Myopic,3,108
+54,Whittle index,3,109
+54,Q-learned Whittle,3,107
+55,No monitoring,3,315
+55,Random,3,265
+55,Myopic,3,148
+55,Whittle index,3,148
+55,Q-learned Whittle,3,144
+56,No monitoring,3,186
+56,Random,3,167
+56,Myopic,3,94
+56,Whittle index,3,94
+56,Q-learned Whittle,3,94
+57,No monitoring,3,267
+57,Random,3,225
+57,Myopic,3,107
+57,Whittle index,3,108
+57,Q-learned Whittle,3,107
+58,No monitoring,3,235
+58,Random,3,184
+58,Myopic,3,107
+58,Whittle index,3,106
+58,Q-learned Whittle,3,110
+59,No monitoring,3,284
+59,Random,3,240
+59,Myopic,3,133
+59,Whittle index,3,135
+59,Q-learned Whittle,3,134
+60,No monitoring,3,294
+60,Random,3,237
+60,Myopic,3,143
+60,Whittle index,3,138
+60,Q-learned Whittle,3,140
+61,No monitoring,3,285
+61,Random,3,200
+61,Myopic,3,108
+61,Whittle index,3,107
+61,Q-learned Whittle,3,108
+62,No monitoring,3,272
+62,Random,3,196
+62,Myopic,3,120
+62,Whittle index,3,120
+62,Q-learned Whittle,3,118
+63,No monitoring,3,257
+63,Random,3,228
+63,Myopic,3,132
+63,Whittle index,3,133
+63,Q-learned Whittle,3,132
+64,No monitoring,3,238
+64,Random,3,215
+64,Myopic,3,122
+64,Whittle index,3,122
+64,Q-learned Whittle,3,123
+65,No monitoring,3,257
+65,Random,3,201
+65,Myopic,3,97
+65,Whittle index,3,102
+65,Q-learned Whittle,3,100
+66,No monitoring,3,348
+66,Random,3,271
+66,Myopic,3,156
+66,Whittle index,3,159
+66,Q-learned Whittle,3,156
+67,No monitoring,3,248
+67,Random,3,173
+67,Myopic,3,113
+67,Whittle index,3,114
+67,Q-learned Whittle,3,115
+68,No monitoring,3,306
+68,Random,3,219
+68,Myopic,3,113
+68,Whittle index,3,114
+68,Q-learned Whittle,3,111
+69,No monitoring,3,288
+69,Random,3,211
+69,Myopic,3,118
+69,Whittle index,3,116
+69,Q-learned Whittle,3,118
+70,No monitoring,3,297
+70,Random,3,230
+70,Myopic,3,124
+70,Whittle index,3,124
+70,Q-learned Whittle,3,123
+71,No monitoring,3,252
+71,Random,3,201
+71,Myopic,3,108
+71,Whittle index,3,108
+71,Q-learned Whittle,3,107
+72,No monitoring,3,332
+72,Random,3,237
+72,Myopic,3,132
+72,Whittle index,3,132
+72,Q-learned Whittle,3,137
+73,No monitoring,3,311
+73,Random,3,245
+73,Myopic,3,138
+73,Whittle index,3,136
+73,Q-learned Whittle,3,136
+74,No monitoring,3,297
+74,Random,3,238
+74,Myopic,3,118
+74,Whittle index,3,118
+74,Q-learned Whittle,3,120
+75,No monitoring,3,245
+75,Random,3,200
+75,Myopic,3,112
+75,Whittle index,3,112
+75,Q-learned Whittle,3,114
+76,No monitoring,3,218
+76,Random,3,167
+76,Myopic,3,91
+76,Whittle index,3,88
+76,Q-learned Whittle,3,86
+77,No monitoring,3,223
+77,Random,3,179
+77,Myopic,3,96
+77,Whittle index,3,96
+77,Q-learned Whittle,3,97
+78,No monitoring,3,254
+78,Random,3,174
+78,Myopic,3,90
+78,Whittle index,3,89
+78,Q-learned Whittle,3,95
+79,No monitoring,3,281
+79,Random,3,223
+79,Myopic,3,154
+79,Whittle index,3,154
+79,Q-learned Whittle,3,152
+80,No monitoring,3,281
+80,Random,3,233
+80,Myopic,3,119
+80,Whittle index,3,121
+80,Q-learned Whittle,3,118
+81,No monitoring,3,334
+81,Random,3,269
+81,Myopic,3,132
+81,Whittle index,3,131
+81,Q-learned Whittle,3,134
+82,No monitoring,3,274
+82,Random,3,201
+82,Myopic,3,111
+82,Whittle index,3,111
+82,Q-learned Whittle,3,112
+83,No monitoring,3,245
+83,Random,3,204
+83,Myopic,3,115
+83,Whittle index,3,115
+83,Q-learned Whittle,3,116
+84,No monitoring,3,301
+84,Random,3,206
+84,Myopic,3,135
+84,Whittle index,3,136
+84,Q-learned Whittle,3,138
+85,No monitoring,3,237
+85,Random,3,196
+85,Myopic,3,113
+85,Whittle index,3,113
+85,Q-learned Whittle,3,112
+86,No monitoring,3,240
+86,Random,3,197
+86,Myopic,3,111
+86,Whittle index,3,111
+86,Q-learned Whittle,3,115
+87,No monitoring,3,248
+87,Random,3,183
+87,Myopic,3,110
+87,Whittle index,3,109
+87,Q-learned Whittle,3,108
+88,No monitoring,3,248
+88,Random,3,205
+88,Myopic,3,110
+88,Whittle index,3,105
+88,Q-learned Whittle,3,106
+89,No monitoring,3,291
+89,Random,3,255
+89,Myopic,3,130
+89,Whittle index,3,130
+89,Q-learned Whittle,3,131
+90,No monitoring,3,207
+90,Random,3,172
+90,Myopic,3,116
+90,Whittle index,3,117
+90,Q-learned Whittle,3,116
+91,No monitoring,3,294
+91,Random,3,251
+91,Myopic,3,140
+91,Whittle index,3,141
+91,Q-learned Whittle,3,143
+92,No monitoring,3,247
+92,Random,3,197
+92,Myopic,3,130
+92,Whittle index,3,131
+92,Q-learned Whittle,3,133
+93,No monitoring,3,265
+93,Random,3,214
+93,Myopic,3,137
+93,Whittle index,3,128
+93,Q-learned Whittle,3,128
+94,No monitoring,3,253
+94,Random,3,209
+94,Myopic,3,118
+94,Whittle index,3,117
+94,Q-learned Whittle,3,118
+95,No monitoring,3,266
+95,Random,3,180
+95,Myopic,3,107
+95,Whittle index,3,106
+95,Q-learned Whittle,3,108
+96,No monitoring,3,278
+96,Random,3,233
+96,Myopic,3,128
+96,Whittle index,3,128
+96,Q-learned Whittle,3,129
+97,No monitoring,3,265
+97,Random,3,203
+97,Myopic,3,116
+97,Whittle index,3,117
+97,Q-learned Whittle,3,115
+98,No monitoring,3,381
+98,Random,3,274
+98,Myopic,3,153
+98,Whittle index,3,154
+98,Q-learned Whittle,3,152
+99,No monitoring,3,252
+99,Random,3,206
+99,Myopic,3,105
+99,Whittle index,3,106
+99,Q-learned Whittle,3,107
+100,No monitoring,3,260
+100,Random,3,222
+100,Myopic,3,124
+100,Whittle index,3,124
+100,Q-learned Whittle,3,127
+101,No monitoring,3,231
+101,Random,3,187
+101,Myopic,3,100
+101,Whittle index,3,101
+101,Q-learned Whittle,3,103
+102,No monitoring,3,286
+102,Random,3,233
+102,Myopic,3,136
+102,Whittle index,3,136
+102,Q-learned Whittle,3,136
+103,No monitoring,3,256
+103,Random,3,219
+103,Myopic,3,123
+103,Whittle index,3,121
+103,Q-learned Whittle,3,127
+104,No monitoring,3,254
+104,Random,3,207
+104,Myopic,3,118
+104,Whittle index,3,119
+104,Q-learned Whittle,3,118
+105,No monitoring,3,317
+105,Random,3,237
+105,Myopic,3,150
+105,Whittle index,3,148
+105,Q-learned Whittle,3,154
+106,No monitoring,3,308
+106,Random,3,220
+106,Myopic,3,115
+106,Whittle index,3,114
+106,Q-learned Whittle,3,119
+107,No monitoring,3,293
+107,Random,3,237
+107,Myopic,3,131
+107,Whittle index,3,131
+107,Q-learned Whittle,3,134
+108,No monitoring,3,281
+108,Random,3,213
+108,Myopic,3,125
+108,Whittle index,3,126
+108,Q-learned Whittle,3,130
+109,No monitoring,3,245
+109,Random,3,198
+109,Myopic,3,107
+109,Whittle index,3,108
+109,Q-learned Whittle,3,105
+110,No monitoring,3,299
+110,Random,3,232
+110,Myopic,3,133
+110,Whittle index,3,135
+110,Q-learned Whittle,3,136
+111,No monitoring,3,288
+111,Random,3,208
+111,Myopic,3,110
+111,Whittle index,3,107
+111,Q-learned Whittle,3,113
+112,No monitoring,3,283
+112,Random,3,196
+112,Myopic,3,114
+112,Whittle index,3,114
+112,Q-learned Whittle,3,117
+113,No monitoring,3,256
+113,Random,3,198
+113,Myopic,3,111
+113,Whittle index,3,109
+113,Q-learned Whittle,3,108
+114,No monitoring,3,272
+114,Random,3,225
+114,Myopic,3,134
+114,Whittle index,3,135
+114,Q-learned Whittle,3,136
+115,No monitoring,3,254
+115,Random,3,194
+115,Myopic,3,112
+115,Whittle index,3,111
+115,Q-learned Whittle,3,111
+116,No monitoring,3,325
+116,Random,3,265
+116,Myopic,3,133
+116,Whittle index,3,133
+116,Q-learned Whittle,3,134
+117,No monitoring,3,260
+117,Random,3,200
+117,Myopic,3,121
+117,Whittle index,3,122
+117,Q-learned Whittle,3,124
+118,No monitoring,3,250
+118,Random,3,192
+118,Myopic,3,101
+118,Whittle index,3,101
+118,Q-learned Whittle,3,100
+119,No monitoring,3,241
+119,Random,3,181
+119,Myopic,3,105
+119,Whittle index,3,105
+119,Q-learned Whittle,3,107
+120,No monitoring,3,315
+120,Random,3,262
+120,Myopic,3,128
+120,Whittle index,3,128
+120,Q-learned Whittle,3,130
+121,No monitoring,3,295
+121,Random,3,227
+121,Myopic,3,122
+121,Whittle index,3,122
+121,Q-learned Whittle,3,128
+122,No monitoring,3,263
+122,Random,3,205
+122,Myopic,3,108
+122,Whittle index,3,106
+122,Q-learned Whittle,3,112
+123,No monitoring,3,288
+123,Random,3,235
+123,Myopic,3,125
+123,Whittle index,3,125
+123,Q-learned Whittle,3,125
+124,No monitoring,3,237
+124,Random,3,198
+124,Myopic,3,124
+124,Whittle index,3,124
+124,Q-learned Whittle,3,126
+125,No monitoring,3,315
+125,Random,3,229
+125,Myopic,3,125
+125,Whittle index,3,125
+125,Q-learned Whittle,3,127
+126,No monitoring,3,312
+126,Random,3,252
+126,Myopic,3,147
+126,Whittle index,3,147
+126,Q-learned Whittle,3,148
+127,No monitoring,3,298
+127,Random,3,217
+127,Myopic,3,107
+127,Whittle index,3,106
+127,Q-learned Whittle,3,108
+128,No monitoring,3,285
+128,Random,3,185
+128,Myopic,3,91
+128,Whittle index,3,91
+128,Q-learned Whittle,3,92
+129,No monitoring,3,271
+129,Random,3,205
+129,Myopic,3,101
+129,Whittle index,3,101
+129,Q-learned Whittle,3,106
+130,No monitoring,3,261
+130,Random,3,222
+130,Myopic,3,120
+130,Whittle index,3,120
+130,Q-learned Whittle,3,122
+131,No monitoring,3,291
+131,Random,3,241
+131,Myopic,3,135
+131,Whittle index,3,134
+131,Q-learned Whittle,3,137
+132,No monitoring,3,263
+132,Random,3,222
+132,Myopic,3,117
+132,Whittle index,3,115
+132,Q-learned Whittle,3,116
+133,No monitoring,3,276
+133,Random,3,205
+133,Myopic,3,114
+133,Whittle index,3,116
+133,Q-learned Whittle,3,115
+134,No monitoring,3,277
+134,Random,3,178
+134,Myopic,3,116
+134,Whittle index,3,117
+134,Q-learned Whittle,3,114
+135,No monitoring,3,216
+135,Random,3,183
+135,Myopic,3,99
+135,Whittle index,3,98
+135,Q-learned Whittle,3,98
+136,No monitoring,3,292
+136,Random,3,235
+136,Myopic,3,120
+136,Whittle index,3,122
+136,Q-learned Whittle,3,124
+137,No monitoring,3,303
+137,Random,3,246
+137,Myopic,3,144
+137,Whittle index,3,144
+137,Q-learned Whittle,3,144
+138,No monitoring,3,232
+138,Random,3,195
+138,Myopic,3,105
+138,Whittle index,3,101
+138,Q-learned Whittle,3,109
+139,No monitoring,3,267
+139,Random,3,215
+139,Myopic,3,133
+139,Whittle index,3,134
+139,Q-learned Whittle,3,135
+140,No monitoring,3,211
+140,Random,3,175
+140,Myopic,3,92
+140,Whittle index,3,92
+140,Q-learned Whittle,3,92
+141,No monitoring,3,343
+141,Random,3,262
+141,Myopic,3,148
+141,Whittle index,3,149
+141,Q-learned Whittle,3,148
+142,No monitoring,3,268
+142,Random,3,216
+142,Myopic,3,109
+142,Whittle index,3,108
+142,Q-learned Whittle,3,107
+143,No monitoring,3,298
+143,Random,3,252
+143,Myopic,3,115
+143,Whittle index,3,113
+143,Q-learned Whittle,3,115
+144,No monitoring,3,240
+144,Random,3,202
+144,Myopic,3,115
+144,Whittle index,3,116
+144,Q-learned Whittle,3,120
+145,No monitoring,3,225
+145,Random,3,193
+145,Myopic,3,107
+145,Whittle index,3,106
+145,Q-learned Whittle,3,107
+146,No monitoring,3,289
+146,Random,3,228
+146,Myopic,3,123
+146,Whittle index,3,123
+146,Q-learned Whittle,3,126
+147,No monitoring,3,285
+147,Random,3,220
+147,Myopic,3,114
+147,Whittle index,3,114
+147,Q-learned Whittle,3,111
+148,No monitoring,3,251
+148,Random,3,202
+148,Myopic,3,110
+148,Whittle index,3,111
+148,Q-learned Whittle,3,109
+149,No monitoring,3,256
+149,Random,3,214
+149,Myopic,3,117
+149,Whittle index,3,118
+149,Q-learned Whittle,3,119
+150,No monitoring,3,291
+150,Random,3,216
+150,Myopic,3,112
+150,Whittle index,3,111
+150,Q-learned Whittle,3,112
+151,No monitoring,3,312
+151,Random,3,241
+151,Myopic,3,145
+151,Whittle index,3,145
+151,Q-learned Whittle,3,142
+152,No monitoring,3,278
+152,Random,3,213
+152,Myopic,3,114
+152,Whittle index,3,112
+152,Q-learned Whittle,3,111
+153,No monitoring,3,289
+153,Random,3,232
+153,Myopic,3,140
+153,Whittle index,3,140
+153,Q-learned Whittle,3,143
+154,No monitoring,3,272
+154,Random,3,203
+154,Myopic,3,99
+154,Whittle index,3,101
+154,Q-learned Whittle,3,105
+155,No monitoring,3,228
+155,Random,3,184
+155,Myopic,3,107
+155,Whittle index,3,103
+155,Q-learned Whittle,3,103
+156,No monitoring,3,278
+156,Random,3,226
+156,Myopic,3,120
+156,Whittle index,3,120
+156,Q-learned Whittle,3,119
+157,No monitoring,3,271
+157,Random,3,234
+157,Myopic,3,140
+157,Whittle index,3,141
+157,Q-learned Whittle,3,143
+158,No monitoring,3,294
+158,Random,3,242
+158,Myopic,3,121
+158,Whittle index,3,121
+158,Q-learned Whittle,3,121
+159,No monitoring,3,298
+159,Random,3,242
+159,Myopic,3,136
+159,Whittle index,3,136
+159,Q-learned Whittle,3,137
+160,No monitoring,3,261
+160,Random,3,200
+160,Myopic,3,113
+160,Whittle index,3,114
+160,Q-learned Whittle,3,116
+161,No monitoring,3,218
+161,Random,3,173
+161,Myopic,3,88
+161,Whittle index,3,91
+161,Q-learned Whittle,3,90
+162,No monitoring,3,291
+162,Random,3,206
+162,Myopic,3,110
+162,Whittle index,3,111
+162,Q-learned Whittle,3,111
+163,No monitoring,3,320
+163,Random,3,239
+163,Myopic,3,123
+163,Whittle index,3,122
+163,Q-learned Whittle,3,124
+164,No monitoring,3,254
+164,Random,3,213
+164,Myopic,3,124
+164,Whittle index,3,123
+164,Q-learned Whittle,3,123
+165,No monitoring,3,246
+165,Random,3,205
+165,Myopic,3,119
+165,Whittle index,3,120
+165,Q-learned Whittle,3,118
+166,No monitoring,3,289
+166,Random,3,213
+166,Myopic,3,109
+166,Whittle index,3,110
+166,Q-learned Whittle,3,109
+167,No monitoring,3,244
+167,Random,3,196
+167,Myopic,3,100
+167,Whittle index,3,99
+167,Q-learned Whittle,3,98
+168,No monitoring,3,274
+168,Random,3,205
+168,Myopic,3,103
+168,Whittle index,3,100
+168,Q-learned Whittle,3,96
+169,No monitoring,3,230
+169,Random,3,184
+169,Myopic,3,109
+169,Whittle index,3,107
+169,Q-learned Whittle,3,110
+170,No monitoring,3,238
+170,Random,3,192
+170,Myopic,3,101
+170,Whittle index,3,102
+170,Q-learned Whittle,3,104
+171,No monitoring,3,322
+171,Random,3,267
+171,Myopic,3,140
+171,Whittle index,3,139
+171,Q-learned Whittle,3,142
+172,No monitoring,3,294
+172,Random,3,232
+172,Myopic,3,122
+172,Whittle index,3,124
+172,Q-learned Whittle,3,123
+173,No monitoring,3,228
+173,Random,3,177
+173,Myopic,3,104
+173,Whittle index,3,106
+173,Q-learned Whittle,3,105
+174,No monitoring,3,296
+174,Random,3,240
+174,Myopic,3,120
+174,Whittle index,3,116
+174,Q-learned Whittle,3,115
+175,No monitoring,3,301
+175,Random,3,255
+175,Myopic,3,137
+175,Whittle index,3,138
+175,Q-learned Whittle,3,140
+176,No monitoring,3,258
+176,Random,3,211
+176,Myopic,3,125
+176,Whittle index,3,126
+176,Q-learned Whittle,3,128
+177,No monitoring,3,272
+177,Random,3,221
+177,Myopic,3,134
+177,Whittle index,3,136
+177,Q-learned Whittle,3,133
+178,No monitoring,3,269
+178,Random,3,214
+178,Myopic,3,111
+178,Whittle index,3,114
+178,Q-learned Whittle,3,114
+179,No monitoring,3,265
+179,Random,3,205
+179,Myopic,3,115
+179,Whittle index,3,119
+179,Q-learned Whittle,3,118
+180,No monitoring,3,211
+180,Random,3,184
+180,Myopic,3,97
+180,Whittle index,3,96
+180,Q-learned Whittle,3,96
+181,No monitoring,3,297
+181,Random,3,229
+181,Myopic,3,126
+181,Whittle index,3,130
+181,Q-learned Whittle,3,128
+182,No monitoring,3,303
+182,Random,3,253
+182,Myopic,3,134
+182,Whittle index,3,133
+182,Q-learned Whittle,3,135
+183,No monitoring,3,253
+183,Random,3,221
+183,Myopic,3,100
+183,Whittle index,3,102
+183,Q-learned Whittle,3,105
+184,No monitoring,3,270
+184,Random,3,205
+184,Myopic,3,121
+184,Whittle index,3,118
+184,Q-learned Whittle,3,117
+185,No monitoring,3,319
+185,Random,3,261
+185,Myopic,3,157
+185,Whittle index,3,157
+185,Q-learned Whittle,3,155
+186,No monitoring,3,260
+186,Random,3,227
+186,Myopic,3,116
+186,Whittle index,3,115
+186,Q-learned Whittle,3,114
+187,No monitoring,3,249
+187,Random,3,202
+187,Myopic,3,117
+187,Whittle index,3,117
+187,Q-learned Whittle,3,117
+188,No monitoring,3,296
+188,Random,3,224
+188,Myopic,3,129
+188,Whittle index,3,126
+188,Q-learned Whittle,3,131
+189,No monitoring,3,277
+189,Random,3,247
+189,Myopic,3,131
+189,Whittle index,3,130
+189,Q-learned Whittle,3,129
+190,No monitoring,3,243
+190,Random,3,218
+190,Myopic,3,114
+190,Whittle index,3,113
+190,Q-learned Whittle,3,115
+191,No monitoring,3,300
+191,Random,3,241
+191,Myopic,3,115
+191,Whittle index,3,117
+191,Q-learned Whittle,3,119
+192,No monitoring,3,249
+192,Random,3,199
+192,Myopic,3,98
+192,Whittle index,3,99
+192,Q-learned Whittle,3,99
+193,No monitoring,3,255
+193,Random,3,226
+193,Myopic,3,109
+193,Whittle index,3,108
+193,Q-learned Whittle,3,107
+194,No monitoring,3,258
+194,Random,3,200
+194,Myopic,3,110
+194,Whittle index,3,110
+194,Q-learned Whittle,3,110
+195,No monitoring,3,261
+195,Random,3,209
+195,Myopic,3,125
+195,Whittle index,3,123
+195,Q-learned Whittle,3,123
+196,No monitoring,3,273
+196,Random,3,218
+196,Myopic,3,114
+196,Whittle index,3,114
+196,Q-learned Whittle,3,116
+197,No monitoring,3,282
+197,Random,3,233
+197,Myopic,3,117
+197,Whittle index,3,118
+197,Q-learned Whittle,3,117
+198,No monitoring,3,271
+198,Random,3,215
+198,Myopic,3,109
+198,Whittle index,3,109
+198,Q-learned Whittle,3,109
+199,No monitoring,3,222
+199,Random,3,182
+199,Myopic,3,103
+199,Whittle index,3,103
+199,Q-learned Whittle,3,104

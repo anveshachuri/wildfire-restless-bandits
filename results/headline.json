@@ -1,0 +1,15 @@
+{
+  "budget": 3,
+  "runs": 200,
+  "indexable": true,
+  "mean_fire_days": {
+    "Whittle index": 118.54,
+    "Myopic": 118.68,
+    "Q-learned Whittle": 119.36,
+    "Random": 215.17,
+    "No monitoring": 270.22
+  },
+  "whittle_minus_myopic": -0.14,
+  "index_mae": 0.0462,
+  "real_2023_fire_days": 203
+}
